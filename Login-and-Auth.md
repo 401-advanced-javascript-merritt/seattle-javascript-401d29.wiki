@@ -9,3 +9,6 @@ React-cookies:
 * component to help manage cookies.
 * set and remove cookies
 * withCookies can access certain areas.
+* Uses context
+* Wraps around app component to pass through methods to children
+* all components can access cookies.
